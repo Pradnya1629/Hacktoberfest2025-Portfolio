@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS | animation-duration Property</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        #container {
+            animation: textFade 5s infinite;
+            text-align: center;
+        }
+
+        #title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #009688;
+            margin-bottom: 0.5rem;
+            padding: 10px;
+            background-color: #e0f2f1;
+            border-radius: 8px;
+        }
+
+        #subtitle {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        @keyframes textFade {
+            from {
+                transform: translateY(100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <div id="title">
+            Welcome to Web Animation
+        </div>
+        <div id="subtitle">
+            Demonstrating the CSS animation-duration property
+        </div>
+    </div>
+</body>
+  
+</html>
